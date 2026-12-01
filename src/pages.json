@@ -1,0 +1,130 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "她岛"
+      }
+    },
+    {
+      "path": "pages/community/community",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "社区"
+      }
+    },
+    {
+      "path": "pages/order/order",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "点单"
+      }
+    },
+    {
+      "path": "pages/message/message",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "消息"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/publish/publish",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "发布"
+      }
+    },
+    {
+      "path": "pages/onboard/onboard",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "欢迎来到她岛"
+      }
+    },
+    {
+      "path": "pages/companion/companion",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "陪玩主页"
+      }
+    },
+    {
+      "path": "pages/confirm/confirm",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "确认陪伴"
+      }
+    },
+    {
+      "path": "pages/chat/chat",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "聊天"
+      }
+    },
+    {
+      "path": "pages/note/note",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "笔记"
+      }
+    },
+    {
+      "path": "pages/expect/expect",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "关系期待"
+      }
+    },
+    {
+      "path": "pages/block/block",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "避雷清单"
+      }
+    },
+    {
+      "path": "pages/commquiz/commquiz",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "沟通风格测试"
+      }
+    },
+    {
+      "path": "pages/research/research",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "真实用户洞察"
+      }
+    },
+    {
+      "path": "pages/recharge/recharge",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "金币与星贝"
+      }
+    },
+    {
+      "path": "pages/persona/persona",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "疗愈人格测评"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#F6F1FD",
+    "backgroundColor": "#F6F1FD",
+    "backgroundTextStyle": "dark"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "tala-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "她岛 Tala · 同频玩伴，温柔作伴（uni-app 跨端 App：Android / iOS / H5 / 小程序）",
+  "allowScripts": {
+    "esbuild": true,
+    "core-js": true,
+    "core-js-pure": true
+  },
+  "scripts": {
+    "dev:h5": "uni",
+    "build:h5": "uni build",
+    "dev:app": "uni -p app",
+    "build:app": "uni build -p app",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "dev:android": "uni -p app-android",
+    "dev:ios": "uni -p app-ios"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "^3.0.0-alpha-5020620260914001",
+    "@dcloudio/uni-components": "^3.0.0-alpha-5020620260914001",
+    "@dcloudio/uni-h5": "^3.0.0-alpha-5020620260914001",
+    "@dcloudio/uni-mp-weixin": "^3.0.0-alpha-5020620260914001",
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "^3.0.0-alpha-5020620260914001",
+    "@dcloudio/vite-plugin-uni": "^3.0.0-alpha-5020620260914001",
+    "vite": "5.2.8"
+  }
+}
